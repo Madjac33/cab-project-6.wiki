@@ -1,1 +1,1 @@
-Welcome to our wiki!
+Welcome to our wiki! (Finalize by Monday)
