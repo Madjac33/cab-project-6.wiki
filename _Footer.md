@@ -1,4 +1,4 @@
-# EVs and GHG Emissions
+# CSC 315 Collaborative Project - EVs, GHG Emissions, and VMT Analysis
 **Ej Gasataya, Emmanuel Pasteur, Madison Bavosa**<br>
 **Professor DeGood**<br>
 **CSC315-01**
