@@ -17,7 +17,7 @@ https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-
 **Phase IV (Elaboration: Database Design)**<br>
 **Phase V(a)**<br>
 **Phase V(b)**<br>
-**Phase VI**<be>
+**Phase VI**<br>
 **Phase VII (Final Project Report)**<br>
 
 ## Project Background
