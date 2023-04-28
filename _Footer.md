@@ -6,9 +6,17 @@
 ## Related Links to Project & Resources
 The datasets used for this project was taken from Sustainable Jersey:
 https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-resources/<br>
+#### Collaborative Documents
 **Phase I**<br>
 **Phase II**<br>
 **Phase III**<br>
+**Phase IV**<br>
+#### CSC315 Documents
+**Phase III**<br>
+**Phase IV**<br>
+**Phase V(a)**<br>
+**Phase V(b)**<br>
+**Phase VI**<br>
 
 ## Project Background
 The goal of this project is to promote sustainability in municipalities in New Jersey. We gathered specific datasets from Sustainable Jersey such as greenhouse gas (GHG) emissions, vehicle miles traveled (VMT), and EV consumption per municipality. Using this information, we planned to design a web application in which users can find the municipalities that correspond with certain conditions. For example, the user can make a query for GHG emissions that contains the min and max range of the total GHG emitted (in metric tons of carbon dioxide), and the query will return the list of municipalities that fall within the GHG range. The same concept also holds when making queries for VMT.
