@@ -7,10 +7,11 @@
 The datasets used for this project was taken from Sustainable Jersey:
 https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-resources/<br>
 #### Collaborative Documents
-**Phase I**<br>
-**Phase II**<br>
-**Phase III**<br>
-**Phase IV**<br>
+**Phase I (Initial Rough Proposal) **<br>
+**Phase II (Proposal) **<br>
+**Phase III (The Database Model Explained) **<br>
+**Phase IV (Final Report) **<be>
+
 #### CSC315 Documents
 **Phase III**<br>
 **Phase IV**<br>
