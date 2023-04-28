@@ -7,17 +7,17 @@
 The datasets used for this project was taken from Sustainable Jersey:
 https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-resources/<br>
 #### Collaborative Documents
-**Phase I (Initial Rough Proposal)**<br>
 **Phase II (Proposal)**<br>
+[Phase II Proposal Group 6.docx](https://github.com/TCNJ-degoodj/cab-project-6/files/11354428/Phase.II.Proposal.Group.6.docx)
+
 **Phase III (The Database Model Explained)**<br>
+[(Group Project) Phase III The Database Model Explained.  - Madison Bavosa, Kristen Libonati, Emmanuel Pasteur, EJ Gasataya, Jessica Malek .pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354431/Group.Project.Phase.III.The.Database.Model.Explained.-.Madison.Bavosa.Kristen.Libonati.Emmanuel.Pasteur.EJ.Gasataya.Jessica.Malek.pdf)
+
 **Phase IV (Final Report)**<be>
 
 #### CSC315 Documents
 **Phase III (Elaboration: Database Model)**<br>
 **Phase IV (Elaboration: Database Design)**<br>
-**Phase V(a)**<br>
-**Phase V(b)**<br>
-**Phase VI**<br>
 **Phase VII (Final Project Report)**<br>
 
 ## Project Background
