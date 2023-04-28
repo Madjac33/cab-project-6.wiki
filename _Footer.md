@@ -6,7 +6,7 @@
 ## Related Links to Project & Resources
 The datasets used for this project was taken from Sustainable Jersey:
 https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-resources/<br>
-#### Collaborative Documents
+### Collaborative Documents
 **Phase I (Initial Video Proposal)**<br>
 
 **Phase II (Written Proposal)**<br>
@@ -17,7 +17,7 @@ https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-
 
 **Phase IV (Final Report)**<be>
 
-#### CSC315 Documents
+### CSC315 Documents
 **Phase III (Elaboration: Database Model)**<br>
 [csc315_phase3.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354475/csc315_phase3.pdf)
 
