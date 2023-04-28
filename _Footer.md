@@ -7,7 +7,9 @@
 The datasets used for this project was taken from Sustainable Jersey:
 https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-resources/<br>
 #### Collaborative Documents
-**Phase II (Proposal)**<br>
+**Phase I (Initial Video Proposal)**<br>
+
+**Phase II (Written Proposal)**<br>
 [collab_phase2.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354463/collab_phase2.pdf)
 
 **Phase III (The Database Model Explained)**<br>
