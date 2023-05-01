@@ -4,7 +4,7 @@
 **CSC315-01**
 
 ## Related Links to Project & Resources
-The datasets used for this project was taken from Sustainable Jersey:<br>
+The datasets used for this project was taken from Sustainable Jersey (dates 2020-2022):<br>
 https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-resources/<br>
 ### Collaborative Documents
 **Phase I (Initial Video Proposal)**<br>
