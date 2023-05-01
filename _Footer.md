@@ -17,8 +17,9 @@ https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-
 [collab_phase3.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354464/collab_phase3.pdf)
 
 **Phase IV (Final Report)**<br>
+[collab_phase4.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354465/collab_phase4.pdf)
+
 Note: The Phase IV Report consists of all the changes made from the **previous phases, such as the Use Case Diagram, project description, and Use Case Descriptions.**<br>
-<<Add before May 2, 12:20 pm >>
 
 **Phase IV (Final Video Proposal)**<br>
 [Youtube Link (Unlisted)](https://youtu.be/ZFIUV1EisJU)
