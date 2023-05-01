@@ -17,6 +17,7 @@ https://www.sustainablejersey.com/resources/data-center/sustainable-jersey-data-
 [collab_phase3.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354464/collab_phase3.pdf)
 
 **Phase IV (Final Report)**<br>
+Note: The Phase IV Report consists of all the changes made from the previous phases
 <<Add before May 2, 12:20 pm >>
 
 ### CSC315 Documents
