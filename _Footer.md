@@ -21,7 +21,7 @@ Note: The Phase IV Report consists of all the changes made from the previous pha
 <<Add before May 2, 12:20 pm >>
 
 **Phase IV (Final Video Proposal)**<br>
-[Youtube Link (Unlisted)]()
+[Youtube Link (Unlisted)](https://youtu.be/ZFIUV1EisJU)
 
 ### CSC315 Documents
 **Phase III (Elaboration: Database Model)**<br>
