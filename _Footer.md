@@ -29,7 +29,7 @@ Note: The Phase IV Report consists of all the changes made from the **previous p
 [csc315_phase3.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354475/csc315_phase3.pdf)
 
 **Phase IV (Elaboration: Database Design)**<br>
-[csc315_phase4.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354476/csc315_phase4.pdf
+[csc315_phase4.pdf](https://github.com/TCNJ-degoodj/cab-project-6/files/11354476/csc315_phase4.pdf)
 
 ## Project Background
 The goal of this project is to promote sustainability in municipalities in New Jersey. We gathered specific datasets from Sustainable Jersey such as greenhouse gas (GHG) emissions, vehicle miles traveled (VMT), and EV consumption per municipality. Using this information, we planned to design a web application in which users can find the municipalities that correspond with certain conditions. For example, the user can make a query for GHG emissions that contains the min and max range of the total GHG emitted (in metric tons of carbon dioxide), and the query will return the list of municipalities that fall within the GHG range. The same concept also holds when making queries for VMT.
